@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+
+
+kind: Deployment
+
+
+metadata:
+  name: express-deploy
+  namespace: express-lab
+
+
+spec:
+
+  replicas: 2
+  selector:
+    matchLabels:
+      app: express-task
+
+  template:
+    metadata:
+      labels:
+        app: express-task
+
+    spec:
+      containers:
+        - name: task
+          image: express-task
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 3000
+

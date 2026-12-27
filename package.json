@@ -1,0 +1,9 @@
+{
+  "name": "express-kube-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Express task API for Docker and Kubernetes practice",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2"}
+}
